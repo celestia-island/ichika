@@ -1,5 +1,6 @@
 [site]
 title = "Ichika"
+logo = "https://celestia.world/logos/ichika.webp"
 description = "A helper library for automatically constructing a thread pool that communicates via message pipes."
 
 cname = "ichika.docs.celestia.world"
