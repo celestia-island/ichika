@@ -70,4 +70,4 @@ Ichika قيد التطوير النشط حاليًا. قد تتغير API بين
 
 ## الترخيص
 
-Ichika مرخص تحت رخية المصدر الاصطناعي الإصناعي (SySL)، الإصدار 1.0. راجع [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE) للتفاصيل.
+Ichika مرخص تحت رخصة المصدر الاصطناعي (SySL)، الإصدار 1.0. راجع [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE) للتفاصيل.
