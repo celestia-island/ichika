@@ -70,4 +70,4 @@ Ichika is currently in active development. The API may change between versions, 
 
 ## License
 
-Ichika is licensed under the MIT License. See [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE) for details.
+Ichika is licensed under the [Synthetic Source License (SySL), Version 1.0](https://github.com/celestia-island/ichika/blob/master/LICENSE).
