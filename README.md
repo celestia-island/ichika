@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/celestia-island/celestia-island.github.io/main/res/logos/ichika.webp" alt="ichika" />
 
-![Crates.io License](https://img.shields.io/crates/l/ichika)
+[![License: SySL 1.0](https://img.shields.io/badge/license-SySL%201.0-blue)](./LICENSE)
 [![Crates.io Version](https://img.shields.io/crates/v/ichika)](https://docs.rs/ichika)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/celestia-island/ichika/test.yml)
 
@@ -25,3 +25,7 @@ let (request, response) = ichika::create_async_pool(
     }
 ).run();
 ```
+
+## License
+
+Licensed under the [Synthetic Source License (SySL), Version 1.0](./LICENSE).
