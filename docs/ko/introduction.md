@@ -70,4 +70,4 @@ Ichika는 현재 활발하게 개발 중입니다. 버전 간에 API가 변경�
 
 ## 라이선스
 
-Ichika는 MIT 라이선스하에 라이선스가 부여됩니다. 자세한 내용은 [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE)를 참조하세요.
+Ichika는 Synthetic Source License (SySL) 라이선스 Version 1.0 아래에 라이선스가 부여됩니다. 자세한 내용은 [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE)를 참조하세요.

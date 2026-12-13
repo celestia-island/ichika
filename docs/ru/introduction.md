@@ -70,4 +70,4 @@ Ichika находится в активной разработке. API може
 
 ## Лицензия
 
-Ichika распространяется под лицензией MIT. Подробнее см. в [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE).
+Ichika распространяется под лицензией Synthetic Source License (SySL), версия 1.0. Подробнее см. в [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE).

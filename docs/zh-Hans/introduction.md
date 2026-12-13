@@ -70,4 +70,4 @@ Ichika 目前正在积极开发中。版本之间的 API 可能会发生变化�
 
 ## 许可证
 
-Ichika 采用 MIT 许可证。详情请参阅 [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE)。
+Ichika 采用 合成源许可证（SySL）版本 1.0。详情请参阅 [LICENSE](https://github.com/celestia-island/ichika/blob/master/LICENSE)。

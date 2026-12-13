@@ -29,3 +29,7 @@ let (request, response) = ichika::create_async_pool(
 ## License
 
 Licensed under the [Synthetic Source License (SySL), Version 1.0](./LICENSE).
+
+The releases already on crates.io (`0.1.0`, `0.1.1`) were published under Apache-2.0
+and keep that licence; a registry entry cannot be amended after the fact. Everything
+from the next release on is SySL-1.0.
